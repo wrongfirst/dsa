@@ -6,3 +6,7 @@ npm-debug.log*
 *.sw?
 .workspace/
 site.toml
+.wrangler/
+.dev.vars
+.env.local
+.vitest/
